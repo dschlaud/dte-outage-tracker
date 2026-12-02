@@ -1,21 +1,21 @@
 {
-  "lastUpdated": "2026-12-02T21:10:00.018Z",
+  "lastUpdated": "2026-12-02T21:30:00.012Z",
   "currentSituations": [
     {
       "key": "crews",
-      "displayValue": "178"
+      "displayValue": "182"
     },
     {
       "key": "customersAffected",
-      "displayValue": "100"
+      "displayValue": "120"
     },
     {
       "key": "percentageWithPower",
       "displayValue": "99.99"
     }
   ],
-  "totalCustomers": "2287459",
-  "customersAffected": "100",
-  "customersWithPower": "2287359",
+  "totalCustomers": "2287500",
+  "customersAffected": "120",
+  "customersWithPower": "2287380",
   "percentageWithPower": "99.99"
 }
