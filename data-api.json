@@ -5,19 +5,19 @@
       {
         "summaryTotalId": "total-1",
         "total_cust_a": {
-          "val": 253133
+          "val": 120
         },
         "total_percent_cust_a": {
-          "val": 11.14
+          "val": 0.01
         },
         "total_percent_cust_active": {
-          "val": 88.86
+          "val": 99.99
         },
         "total_cust_s": 2271592,
-        "total_outages": 36812
+        "total_outages": 58
       }
     ],
-    "date_generated": "2026-12-15T17:34:10.721397544Z",
+    "date_generated": "2026-12-15T17:43:57.907783753Z",
     "overwritten_ca": false,
     "overwritten_etr": false,
     "page_mode": {
