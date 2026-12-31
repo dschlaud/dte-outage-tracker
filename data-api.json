@@ -5,7 +5,7 @@
       {
         "summaryTotalId": "total-1",
         "total_cust_a": {
-          "val": 4
+          "val": 16
         },
         "total_percent_cust_a": {
           "val": 0.01
@@ -14,10 +14,10 @@
           "val": 99.99
         },
         "total_cust_s": 2272862,
-        "total_outages": 4
+        "total_outages": 5
       }
     ],
-    "date_generated": "2026-12-31T09:02:59.929633494Z",
+    "date_generated": "2026-12-31T09:32:48.857009277Z",
     "overwritten_ca": false,
     "overwritten_etr": false,
     "page_mode": {
