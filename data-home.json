@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2027-01-02T09:00:00.013Z",
+  "lastUpdated": "2027-01-02T09:30:00.027Z",
   "currentSituations": [
     {
       "key": "crews",
@@ -7,15 +7,15 @@
     },
     {
       "key": "customersAffected",
-      "displayValue": "24"
+      "displayValue": "22"
     },
     {
       "key": "percentageWithPower",
       "displayValue": "99.99"
     }
   ],
-  "totalCustomers": "2290687",
-  "customersAffected": "24",
-  "customersWithPower": "2290663",
+  "totalCustomers": "2290686",
+  "customersAffected": "22",
+  "customersWithPower": "2290664",
   "percentageWithPower": "99.99"
 }
